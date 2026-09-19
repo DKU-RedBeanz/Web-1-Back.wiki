@@ -8,7 +8,7 @@
 
 ## 1. 이번 기간에 함께 해볼 일을 정해요 — 스프린트
 
-**스프린트(Sprint)**는 일정 기간 동안 함께 해보기로 정한 작업 묶음입니다. 이번에는 [Sprint 1](https://github.com/DKU-RedBeanz/Web-1-Back/milestone/1)을 **미정**까지 진행합니다.
+**스프린트(Sprint)**는 일정 기간 동안 함께 해보기로 정한 작업 묶음입니다. 이번에는 [Sprint 1](https://github.com/DKU-RedBeanz/Web-1-Back/milestone/1)을 **2026-09-24(목)**까지 진행합니다.
 
 GitHub의 **마일스톤(Milestone)**은 이 작업들을 같은 마감일 아래 모아 보는 기능입니다. 이번 팀에서는 스프린트별로 마일스톤을 사용합니다. 상세 이슈는 멘토가 정리한 후 연결합니다.
 
@@ -24,13 +24,13 @@ GitHub의 **마일스톤(Milestone)**은 이 작업들을 같은 마감일 아�
 
 ## 3. 누가 맡고 어디까지 하면 끝인지 확인해요 — 담당자·완료 기준
 
-**Assignee**는 그 일을 맡은 사람입니다. 아래 역할은 배정 전 초안입니다. 담당 A(미정)(A): 공통 프로젝트와 연결 설정, 담당 B(미정)(B)·담당 C(미정)(C): 공통 코드로 개인 DB 연결 확인입니다. 실제 GitHub 계정 지정은 멘토가 진행합니다.
+**Assignee**는 그 일을 맡은 사람입니다. 박인찬님은 프론트, 유다현님은 Spring 공통 프로젝트·MySQL·.env, 유관우님은 Security 초기 설정을 맡습니다. 실제 GitHub 계정 지정은 멘토가 계정을 확인한 뒤 진행합니다.
 
 **완료 기준**은 ‘무엇을 확인하면 이 일이 끝났다고 할 수 있는가’입니다. 이번에는 서버가 켜지는 것에 더해, 애플리케이션에서 개인 MySQL로 `SELECT 1`을 실행한 결과를 확인합니다.
 
-**선행 작업**은 내 작업 전에 먼저 끝나야 하는 일입니다. 담당 B(미정)님·담당 C(미정)님은 담당 A(미정)님의 코드가 병합되기 전에도 개인 MySQL을 준비할 수 있지만, 공통 코드 실행은 병합 이후 진행합니다.
+**선행 작업**은 내 작업 전에 먼저 끝나야 하는 일입니다. 유관우님은 유다현님의 코드가 병합되기 전에도 개인 MySQL을 준비할 수 있지만, 공통 코드 실행은 병합 이후 진행합니다.
 
-IDE 공통 `.env` 로딩·`.env.example` 제공·개인 `.env` Git 제외를 포함한 공통 코드와 MySQL 연결 설정·검증 방법은 [#1](https://github.com/DKU-RedBeanz/Web-1-Back/issues/1)에서 구현합니다. 병합 후 팀원용 실행 안내·연결 지원과 세 사람의 결과 확인은 [#2](https://github.com/DKU-RedBeanz/Web-1-Back/issues/2)에서 진행합니다.
+IDE 공통 `.env` 로딩·`.env.example` 제공·개인 `.env` Git 제외를 포함한 공통 코드와 MySQL 연결 설정·검증 방법은 [#1](https://github.com/DKU-RedBeanz/Web-1-Back/issues/1)에서 구현합니다. 병합 후 팀원용 실행 안내·연결 지원과 백엔드 두 사람의 결과 확인은 [#2](https://github.com/DKU-RedBeanz/Web-1-Back/issues/2)에서 진행합니다.
 
 ## 4. 내 작업 공간에서 코드를 수정해요 — 브랜치·커밋·Push
 
@@ -154,9 +154,13 @@ git rebase origin/dev
 - 실제 비밀값 포함 여부
 - 향후 기능 작업에서 입력 검증·예외·권한 처리 확인
 
-Sprint 1에는 CRUD나 인증 기능 구현을 리뷰 완료 조건으로 추가하지 않습니다.
+Sprint 1의 Security 초기 설정·테스트는 리뷰 대상입니다. 실제 회원가입·DB 로그인·CRUD 구현은 완료 조건에 포함하지 않습니다.
 
 
 ---
 
 [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments) · [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Git-Convention) · [시작하기](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Home)
+
+## AI 활용과 함께 이해하기
+
+AI로 개념 설명·코드 초안·오류 해결 도움을 받아도 됩니다. 결과는 직접 실행하고 주요 코드·설정의 이유를 PR에서 설명합니다. 이해가 어려운 부분은 질문으로 남겨 함께 살펴봅니다. 손으로 직접 작성하며 익히는 방식도 존중하며, 막히거나 일정이 지체되면 멘토에게 알려주세요.

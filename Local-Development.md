@@ -2,7 +2,9 @@
 
 현재는 초기 프로젝트 구성 전 안내입니다. **로컬 개발·테스트 DB는 각자의 개인 로컬 MySQL**입니다. 팀 공유 AWS RDS는 추후 논의 대상입니다.
 
-공통 코드와 MySQL 연결 설정·검증 방법은 [#1](https://github.com/DKU-RedBeanz/Web-1-Back/issues/1)에서 구현합니다. 병합 후 팀원용 실행 안내·연결 지원과 세 사람의 결과 확인은 [#2](https://github.com/DKU-RedBeanz/Web-1-Back/issues/2)에서 진행합니다.
+공통 코드와 MySQL 연결 설정·검증 방법은 [#1](https://github.com/DKU-RedBeanz/Web-1-Back/issues/1)에서 구현합니다. 병합 후 팀원용 실행 안내·연결 지원과 백엔드 두 사람의 결과 확인은 [#2](https://github.com/DKU-RedBeanz/Web-1-Back/issues/2)에서 진행합니다.
+
+유다현님이 공통 설정과 안내를 작성하고 유관우님이 연결을 재현합니다. 프론트 담당 박인찬님의 MySQL 연결은 필수가 아닙니다.
 
 ## 기준 설정
 
