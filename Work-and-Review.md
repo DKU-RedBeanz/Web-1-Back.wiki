@@ -159,4 +159,4 @@ Sprint 1에는 CRUD나 인증 기능 구현을 리뷰 완료 조건으로 추가
 
 ---
 
-[Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments) · [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Git-Convention) · [시작하기](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/시작하기)
+[Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments) · [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Git-Convention) · [시작하기](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Home)

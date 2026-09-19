@@ -6,4 +6,4 @@
 
 ---
 
-[Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments) · [시작하기](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/시작하기)
+[Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments) · [시작하기](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Home)
