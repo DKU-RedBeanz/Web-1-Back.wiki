@@ -1,5 +1,7 @@
 # Git 컨벤션
 
+이 협업·리뷰·병합 규칙은 1팀 백엔드(`Web-1-Back`)와 프론트엔드(`Web-1-Front`)에 공통 적용합니다.
+
 ## 브랜치와 병합
 
 | 브랜치 | 용도 | 병합 방법 |
@@ -39,7 +41,7 @@
 
 ## 운영 규칙과 실제 설정 상태
 
-2026-09-23 확인한 상태입니다.
+2026-09-23 두 저장소에서 확인한 상태입니다.
 
 | 항목 | 확인 상태 |
 |---|---|
@@ -48,7 +50,8 @@
 | `main`·`dev` 보호 | PR 필수, 승인 1명 이상 필수 |
 | 코드 변경 커밋 Push | 기존 승인 해제 — 재리뷰·재승인 필요 |
 | 보호 규칙 우회 | 없음 — 관리자 포함 |
-| 저장소 ruleset | [활성 보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Back/rules/23856567) |
+| 백엔드 ruleset | [활성 보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Back/rules/23856567) |
+| 프론트엔드 ruleset | [활성 보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Front/rules/23856568) |
 | GitHub Actions workflow | 0개 |
 
 GitHub는 `main`·`dev`에 직접 Push하는 대신 PR을 거치고 승인 1명 이상을 받도록 강제합니다. 코드 변경 커밋을 Push하면 기존 승인이 해제됩니다. **멘토에게 승인받고 PR 작성자가 병합하는 것은 팀 운영 규칙**이며, 승인자를 멘토로 한정하는 설정은 아닙니다. CI 구성은 [TO-DO](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/TODO)에서 별도로 관리합니다.

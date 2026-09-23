@@ -1,5 +1,7 @@
 # 작업 및 코드 리뷰 절차
 
+이 협업·리뷰·병합 규칙은 1팀 백엔드(`Web-1-Back`)와 프론트엔드(`Web-1-Front`)에 공통 적용합니다.
+
 **스프린트 → 이슈 → 담당자·완료 기준 → 브랜치 → PR → 리뷰 → 머지 → 회고**
 
 처음부터 모든 용어를 외울 필요는 없습니다. 이번에 할 일을 하나 고르고, 작업한 내용을 공유하고, 피드백을 반영하는 과정을 함께 연습합니다. 아래 순서대로 진행하며 필요한 용어를 하나씩 익히면 됩니다.
@@ -40,7 +42,7 @@ IDE 공통 `.env` 로딩·`.env.example` 제공·개인 `.env` Git 제외를 포
 
 ### 코드 받기와 브랜치 생성
 
-공용 `dev` 브랜치에서 작업을 시작합니다. GitHub 접근 인증은 먼저 준비합니다.
+공용 `dev` 브랜치에서 작업을 시작합니다. GitHub 접근 인증은 먼저 준비합니다. 아래 실행 예시는 백엔드 저장소 기준이며, 프론트엔드는 저장소 URL과 폴더명을 `Web-1-Front`로 바꿔 같은 절차를 따릅니다.
 
 ```bash
 git clone https://github.com/DKU-RedBeanz/Web-1-Back.git
@@ -108,7 +110,7 @@ git push -u origin config/3-mysql-connection
 
 PR 작성자는 멘토의 승인, 완료 조건, 최신 수정, 충돌, 남은 리뷰 의견을 확인한 뒤 병합합니다. 승인 후 코드를 추가로 수정했다면 멘토에게 재리뷰를 요청하고 다시 승인받습니다. CI가 도입된 뒤에는 해당 체크 성공도 확인합니다. 일부 범위만 끝났다면 이슈를 닫지 않습니다.
 
-`main`·`dev`에는 직접 Push하지 않고 PR로 반영합니다. `dev → main`은 기존대로 **Create a merge commit**을 사용합니다. [보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Back/rules/23856567)은 승인 1명 이상을 요구하고, 코드 변경 커밋 Push 시 기존 승인을 해제하며, 관리자에게도 우회를 허용하지 않습니다. **멘토에게 승인받는 것은 팀 운영 규칙**입니다.
+`main`·`dev`에는 직접 Push하지 않고 PR로 반영합니다. `dev → main`은 기존대로 **Create a merge commit**을 사용합니다. [백엔드 보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Back/rules/23856567)과 [프론트엔드 보호 규칙](https://github.com/DKU-RedBeanz/Web-1-Front/rules/23856568)은 승인 1명 이상을 요구하고, 코드 변경 커밋 Push 시 기존 승인을 해제하며, 관리자에게도 우회를 허용하지 않습니다. **멘토에게 승인받는 것은 팀 운영 규칙**입니다.
 
 ```bash
 git switch dev
