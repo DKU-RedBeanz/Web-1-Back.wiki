@@ -9,7 +9,7 @@
 | 박인찬 | 프론트 기본 프로젝트·핵심 사용자 흐름 화면 |
 | 유다현 | Spring 공통 프로젝트·MySQL·.env 설정, 백엔드 연결 지원 |
 | 유관우 | Spring Security 인증·인가 초기 설정, 개인 MySQL 연결 확인 |
-| 멘토 | 요구사항·범위 조율, 이슈 배정, 코드 리뷰·병합 |
+| 멘토 | 요구사항·범위 조율, 이슈 배정, 코드 리뷰·승인 |
 
 [프론트 저장소](https://github.com/DKU-RedBeanz/Web-1-Front) · [백엔드 저장소](https://github.com/DKU-RedBeanz/Web-1-Back)
 
