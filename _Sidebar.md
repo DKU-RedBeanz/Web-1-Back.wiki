@@ -7,11 +7,10 @@
 
 ## Process
 
-- [Sprint 2 — 조회 API 및 회원 기능](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Sprint-2)
-
 - [과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Assignments)
 - [Sprint 0](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Sprint-0)
 - [Sprint 1](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Sprint-1)
+- [Sprint 2 — 조회 API 및 회원 기능](https://github.com/DKU-RedBeanz/Web-1-Back/wiki/Sprint-2)
 
 ## 회의
 
